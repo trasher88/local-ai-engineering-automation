@@ -132,14 +132,14 @@ flowchart TB
 
 ## Навигация по документации
 
-[01 - Вычислительная инфраструктура и интеграция GPU](docs/01-ai-infrastructure.md)
-[02 - Локальное развёртывание языковых моделей](docs/02-local-llm-deployment.md)
-[03 - Автоматизация программной инженерии с применением ИИ](docs/03-ai-assisted-software-engineering.md)
-[04 - RAG и гибридный поиск](docs/04-rag-and-hybrid-retrieval.md)
-[05 - Интеграция инструментов через MCP](docs/05-mcp-integration.md)
-[06 - Агентные AI-системы и Agent Skills](docs/06-agentic-ai-and-skills.md)
-[07 - Исследование языковых моделей и организация рабочей среды](docs/07-llm-research-and-ai-workspace.md)
-[08 - LLMOps и обеспечение надёжности AI-систем](docs/08-llmops-and-reliability.md)
+- [01 - Вычислительная инфраструктура и интеграция GPU](docs/01-ai-infrastructure.md)
+- [02 - Локальное развёртывание языковых моделей](docs/02-local-llm-deployment.md)
+- [03 - Автоматизация программной инженерии с применением ИИ](docs/03-ai-assisted-software-engineering.md)
+- [04 - RAG и гибридный поиск](docs/04-rag-and-hybrid-retrieval.md)
+- [05 - Интеграция инструментов через MCP](docs/05-mcp-integration.md)
+- [06 - Агентные AI-системы и Agent Skills](docs/06-agentic-ai-and-skills.md)
+- [07 - Исследование языковых моделей и организация рабочей среды](docs/07-llm-research-and-ai-workspace.md)
+- [08 - LLMOps и обеспечение надёжности AI-систем](docs/08-llmops-and-reliability.md)
 
 
 ## Уведомление о конфиденциальности
